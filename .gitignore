@@ -1,0 +1,11 @@
+# Virtual environments
+env/
+
+# Jupyter 
+.ipynb_checkpoints
+
+# Python cache files
+__pycache__/
+
+# Data
+data/
